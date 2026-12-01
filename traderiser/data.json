@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
-  "published_at": "2026-12-01T15:35:38.831268+00:00",
-  "valuation_as_of": "2026-12-01T15:35:03.445000+00:00",
+  "published_at": "2026-12-01T17:36:10.679696+00:00",
+  "valuation_as_of": "2026-12-01T17:35:39.665000+00:00",
   "valuation_provenance": "fresh_broker_supplied",
   "experiment": {
     "name": "TradeRiser Agentic Trading Experiment",
@@ -10,13 +10,13 @@
     "objective": "Continue the live observation through December 31, 2026 using the experiment&amp;#x27;s cumulative contributed funds."
   },
   "account": {
-    "value": 100.6827,
+    "value": 100.6375,
     "cash": 10.0,
-    "invested": 90.6807,
+    "invested": 90.6394,
     "buying_power": 10.0,
     "net_contributions": 10.0,
-    "investment_gain": 90.6827,
-    "simple_return_on_contributions": 9.06827,
+    "investment_gain": 90.6375,
+    "simple_return_on_contributions": 9.06375,
     "currency": "USD",
     "contribution_source": "account_owner_correction",
     "cash_flow_history_complete": false
@@ -27,7 +27,7 @@
       "shares": 1.1e-05,
       "average_price": 0.0,
       "cost_basis": 0.0,
-      "current_value": 0.00301873,
+      "current_value": 0.0030395749999999997,
       "strategy": "champion"
     },
     {
@@ -35,7 +35,7 @@
       "shares": 0.101018,
       "average_price": 66.42,
       "cost_basis": 6.70961556,
-      "current_value": 7.0991611716000005,
+      "current_value": 7.07580581,
       "strategy": "champion"
     },
     {
@@ -43,7 +43,7 @@
       "shares": 9e-05,
       "average_price": 111.11,
       "cost_basis": 0.0099999,
-      "current_value": 0.0097866,
+      "current_value": 0.009781200000000002,
       "strategy": "champion"
     },
     {
@@ -51,7 +51,7 @@
       "shares": 0.018178,
       "average_price": 260.75,
       "cost_basis": 4.7399135,
-      "current_value": 4.91024136,
+      "current_value": 4.89642608,
       "strategy": "champion"
     },
     {
@@ -59,7 +59,7 @@
       "shares": 0.007813,
       "average_price": 1389.99,
       "cost_basis": 10.85999187,
-      "current_value": 10.992422220000002,
+      "current_value": 10.967967530000001,
       "strategy": "champion"
     },
     {
@@ -67,7 +67,7 @@
       "shares": 0.001677,
       "average_price": 787.12,
       "cost_basis": 1.3200002400000002,
-      "current_value": 1.6431581400000002,
+      "current_value": 1.64520408,
       "strategy": "champion"
     },
     {
@@ -75,7 +75,7 @@
       "shares": 0.030716,
       "average_price": 339.56,
       "cost_basis": 10.429924960000001,
-      "current_value": 10.7628864,
+      "current_value": 10.76687948,
       "strategy": "champion"
     },
     {
@@ -83,7 +83,7 @@
       "shares": 0.010548,
       "average_price": 454.11,
       "cost_basis": 4.7899522800000005,
-      "current_value": 4.9554504,
+      "current_value": 4.98888756,
       "strategy": "champion"
     },
     {
@@ -91,7 +91,7 @@
       "shares": 0.950327,
       "average_price": 35.39,
       "cost_basis": 33.63207253,
-      "current_value": 33.693843785,
+      "current_value": 33.6948891447,
       "strategy": "champion"
     },
     {
@@ -99,7 +99,7 @@
       "shares": 0.056092,
       "average_price": 98.41,
       "cost_basis": 5.52001372,
-      "current_value": 5.30181584,
+      "current_value": 5.308546880000001,
       "strategy": "champion"
     },
     {
@@ -107,7 +107,7 @@
       "shares": 0.018681,
       "average_price": 178.26,
       "cost_basis": 3.33007506,
-      "current_value": 3.2589004499999996,
+      "current_value": 3.273191415,
       "strategy": "champion"
     },
     {
@@ -115,7 +115,7 @@
       "shares": 0.154143,
       "average_price": 28.42,
       "cost_basis": 4.3807440600000005,
-      "current_value": 4.40540694,
+      "current_value": 4.3776611999999995,
       "strategy": "champion"
     },
     {
@@ -123,7 +123,7 @@
       "shares": 0.012656,
       "average_price": 297.09,
       "cost_basis": 3.75997104,
-      "current_value": 3.6446116000000006,
+      "current_value": 3.6310709456000003,
       "strategy": "champion"
     }
   ],
@@ -16559,6 +16559,72 @@
       ],
       "regime": null,
       "stage": "evaluation"
+    },
+    {
+      "kind": "champion",
+      "generated_at": "2026-12-01T17:34:54.786405+00:00",
+      "status": "proposed",
+      "selected": [
+        "AAPL",
+        "AMGN",
+        "APH",
+        "DE",
+        "GILD",
+        "JNJ",
+        "LIN",
+        "LLY",
+        "MCK",
+        "MRNA",
+        "NET",
+        "PANW",
+        "PFE",
+        "PG",
+        "SCHD",
+        "TMO",
+        "V",
+        "WMT",
+        "XLP",
+        "XLV"
+      ],
+      "orders": [
+        {
+          "symbol": "PANW",
+          "side": "buy",
+          "dollars": 4.05,
+          "reason": "rules_based_rebalance",
+          "decision_class": "routine_replacement",
+          "funding_source": "available_cash"
+        },
+        {
+          "symbol": "NET",
+          "side": "buy",
+          "dollars": 3.21,
+          "reason": "rules_based_rebalance",
+          "decision_class": "routine_replacement",
+          "funding_source": "available_cash"
+        },
+        {
+          "symbol": "DE",
+          "side": "buy",
+          "dollars": 2.73,
+          "reason": "rules_based_rebalance",
+          "decision_class": "routine_replacement",
+          "funding_source": "available_cash"
+        }
+      ],
+      "explanation": [
+        "Signal-only evaluation completed during the December 1 regular session rerun for manual entry; no authorization or assistant order submission occurred.",
+        "Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred.",
+        "PANW: rebalance to rules-based target.",
+        "NET: rebalance to rules-based target.",
+        "DE: rebalance to rules-based target.",
+        "IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal).",
+        "ABBV: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions).",
+        "IHE: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions).",
+        "KO: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions)."
+      ],
+      "regime": null,
+      "stage": "evaluation"
     }
   ],
   "portfolio_history": [
@@ -19531,83 +19597,83 @@
     },
     {
       "date": "2026-12-01",
-      "value": 100.6827,
+      "value": 100.6375,
       "cash": 10.0,
       "holdings": [
         {
           "symbol": "IWM",
           "shares": 1.1e-05,
-          "value": 0.00301873
+          "value": 0.0030395749999999997
         },
         {
           "symbol": "DIVB",
           "shares": 0.101018,
-          "value": 7.0991611716000005
+          "value": 7.07580581
         },
         {
           "symbol": "IHE",
           "shares": 9e-05,
-          "value": 0.0097866
+          "value": 0.009781200000000002
         },
         {
           "symbol": "JNJ",
           "shares": 0.018178,
-          "value": 4.91024136
+          "value": 4.89642608
         },
         {
           "symbol": "LLY",
           "shares": 0.007813,
-          "value": 10.992422220000002
+          "value": 10.967967530000001
         },
         {
           "symbol": "REGN",
           "shares": 0.001677,
-          "value": 1.6431581400000002
+          "value": 1.64520408
         },
         {
           "symbol": "AAPL",
           "shares": 0.030716,
-          "value": 10.7628864
+          "value": 10.76687948
         },
         {
           "symbol": "AMGN",
           "shares": 0.010548,
-          "value": 4.9554504
+          "value": 4.98888756
         },
         {
           "symbol": "SCHD",
           "shares": 0.950327,
-          "value": 33.693843785
+          "value": 33.6948891447
         },
         {
           "symbol": "KO",
           "shares": 0.056092,
-          "value": 5.30181584
+          "value": 5.308546880000001
         },
         {
           "symbol": "GILD",
           "shares": 0.018681,
-          "value": 3.2589004499999996
+          "value": 3.273191415
         },
         {
           "symbol": "PFE",
           "shares": 0.154143,
-          "value": 4.40540694
+          "value": 4.3776611999999995
         },
         {
           "symbol": "ABBV",
           "shares": 0.012656,
-          "value": 3.6446116000000006
+          "value": 3.6310709456000003
         }
       ],
-      "captured_at": "2026-12-01T15:35:03.445000+00:00",
+      "captured_at": "2026-12-01T17:35:39.665000+00:00",
       "source": "fresh_broker_supplied",
       "breakdown_estimated": false,
       "note": "Lifetime net contributions reflect the account owner's corrected total. A corrected dated cash-flow ledger was not supplied; historical cash-flow returns and matched benchmark comparisons are unavailable.",
       "net_cash_flow": null,
       "contributions": null,
       "withdrawals": null,
-      "change": 26.9806,
+      "change": 26.9354,
       "change_pct": null,
       "market_gain": null,
       "return_unavailable_reason": "corrected_contribution_history_timing_unknown",
@@ -19621,7 +19687,7 @@
     }
   ],
   "performance": {
-    "simple_return_on_contributions": 9.06827,
+    "simple_return_on_contributions": 9.06375,
     "time_weighted_return": null,
     "time_weighted_quality": "unavailable_corrected_cash_flow_history",
     "money_weighted": {
@@ -19645,9 +19711,9 @@
   },
   "daily_briefing": {
     "as_of": "2026-12-01",
-    "headline": "December 1 signal completed: 0 sells and 3 buys.",
-    "portfolio_context": "Broker account value $100.68; cash and unleveraged buying power $10.00; 13 holdings, valued as of 2026-12-01T15:35:03.445Z using the latest timestamped broker quotes.",
-    "market_context": "The completed-session screen qualified MRNA, PANW, NET, DE, DIVB, AMGN, JNJ, SCHD, GILD, AAPL, LIN, LLY, V, PFE, TMO, APH, XLV, MA, XLP, WMT, PG, MCK, COST, DIS, BRK-B, REGN, DHR, ACN, SPGI, META, HD, SPOT, SGOV, BIL, MCD, AZO, ISRG for consideration. Separate dividend-yield research, provider catalog as of 2026-10-15: HOOY 88.08%; GDXY 81.80%; PLTW 74.56%; YBTC 60.10%; AMDW 48.24%; BLOX 45.32%; AMDY 35.73%; KSLV 32.57%; IEP 29.83%; OXLC 28.78%. This ranks indicated dividend yield, not total return. High yield can reflect a falling price, a nonrecurring distribution, or an unsustainable payout. It does not affect live orders. Signal-only evaluation completed during the December 1 regular session for manual entry; no authorization or assistant order submission occurred. Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred. PANW: rebalance to rules-based target. NET: rebalance to rules-based target. DE: rebalance to rules-based target. IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). ABBV: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions). IHE: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions). KO: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions).",
+    "headline": "December 1 rerun signal completed: 0 sells and 3 buys.",
+    "portfolio_context": "Broker account value $100.64; cash and unleveraged buying power $10.00; 13 holdings, valued as of 2026-12-01T17:35:39.665Z using the latest timestamped broker quotes.",
+    "market_context": "The completed-session screen qualified MRNA, PANW, NET, DE, DIVB, AMGN, JNJ, SCHD, GILD, AAPL, LIN, LLY, V, PFE, TMO, APH, XLV, MA, XLP, WMT, PG, MCK, COST, DIS, BRK-B, REGN, DHR, ACN, SPGI, META, HD, SPOT, SGOV, BIL, MCD, AZO, ISRG for consideration. Separate dividend-yield research, provider catalog as of 2026-10-15: HOOY 88.08%; GDXY 81.80%; PLTW 74.56%; YBTC 60.10%; AMDW 48.24%; BLOX 45.32%; AMDY 35.73%; KSLV 32.57%; IEP 29.83%; OXLC 28.78%. This ranks indicated dividend yield, not total return. High yield can reflect a falling price, a nonrecurring distribution, or an unsustainable payout. It does not affect live orders. Signal-only evaluation completed during the December 1 regular session rerun for manual entry; no authorization or assistant order submission occurred. Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred. PANW: rebalance to rules-based target. NET: rebalance to rules-based target. DE: rebalance to rules-based target. IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). ABBV: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions). IHE: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions). KO: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions).",
     "champion": "BUY $4.05 PANW: rebalance to rules-based target; BUY $3.21 NET: rebalance to rules-based target; BUY $2.73 DE: rebalance to rules-based target",
     "challenger": "Previously produced research is retained with its original dates; no new challenger cycle was run.",
     "disclosure": "Signal generated during the December 1 regular session using completed November 30 data. Manual entry following TradeRiser decisions; no trades were submitted by this run."
@@ -19682,7 +19748,7 @@
   },
   "evidence": {
     "live_days": 114,
-    "champion_cycles": 131,
+    "champion_cycles": 132,
     "challenger_cycles": 63,
     "reconciled_trades": 13,
     "benchmark": "Equal-weight provider universe",
@@ -19859,10 +19925,10 @@
       {
         "symbol": "WDC",
         "eligible": false,
-        "score": 1.511397,
+        "score": 1.511396,
         "return_5d": 0.23178,
         "return_21d": -0.186591,
-        "momentum_12_1": 1.511397,
+        "momentum_12_1": 1.511396,
         "momentum_63d": -0.28591,
         "momentum_126d": -0.410807,
         "distance_from_200d_average": -0.238801,
@@ -19939,10 +20005,10 @@
       {
         "symbol": "MPC",
         "eligible": false,
-        "score": 1.281898,
+        "score": 1.281899,
         "return_5d": 0.012119,
         "return_21d": -0.138341,
-        "momentum_12_1": 1.281898,
+        "momentum_12_1": 1.281899,
         "momentum_63d": -0.001724,
         "momentum_126d": 0.444741,
         "distance_from_200d_average": 0.202869,
@@ -20179,10 +20245,10 @@
       {
         "symbol": "COP",
         "eligible": false,
-        "score": 0.760674,
+        "score": 0.760675,
         "return_5d": 0.017338,
         "return_21d": -0.070912,
-        "momentum_12_1": 0.760674,
+        "momentum_12_1": 0.760675,
         "momentum_63d": 0.052088,
         "momentum_126d": 0.214058,
         "distance_from_200d_average": 0.123471,
@@ -20399,10 +20465,10 @@
       {
         "symbol": "ASML",
         "eligible": false,
-        "score": 0.619615,
+        "score": 0.619616,
         "return_5d": 0.039417,
         "return_21d": -0.214579,
-        "momentum_12_1": 0.619615,
+        "momentum_12_1": 0.619616,
         "momentum_63d": -0.222961,
         "momentum_126d": -0.189737,
         "distance_from_200d_average": -0.175141,
@@ -20679,10 +20745,10 @@
       {
         "symbol": "VRT",
         "eligible": false,
-        "score": 0.43059,
+        "score": 0.430589,
         "return_5d": 0.129937,
         "return_21d": -0.236171,
-        "momentum_12_1": 0.43059,
+        "momentum_12_1": 0.430589,
         "momentum_63d": -0.273783,
         "momentum_126d": -0.418888,
         "distance_from_200d_average": -0.305775,
@@ -21128,10 +21194,10 @@
       {
         "symbol": "LIN",
         "eligible": true,
-        "score": 0.250246,
+        "score": 0.250247,
         "return_5d": 0.05471,
         "return_21d": 0.05404,
-        "momentum_12_1": 0.250246,
+        "momentum_12_1": 0.250247,
         "momentum_63d": 0.086822,
         "momentum_126d": 0.073097,
         "distance_from_200d_average": 0.065746,
@@ -21370,10 +21436,10 @@
       {
         "symbol": "KRE",
         "eligible": false,
-        "score": 0.180865,
+        "score": 0.180866,
         "return_5d": 0.016101,
         "return_21d": -0.047214,
-        "momentum_12_1": 0.180865,
+        "momentum_12_1": 0.180866,
         "momentum_63d": -0.050906,
         "momentum_126d": 0.028015,
         "distance_from_200d_average": -0.016893,
@@ -21550,10 +21616,10 @@
       {
         "symbol": "ETN",
         "eligible": false,
-        "score": 0.161912,
+        "score": 0.161911,
         "return_5d": 0.061446,
         "return_21d": -0.158095,
-        "momentum_12_1": 0.161912,
+        "momentum_12_1": 0.161911,
         "momentum_63d": -0.17519,
         "momentum_126d": -0.16944,
         "distance_from_200d_average": -0.160344,
@@ -21611,10 +21677,10 @@
       {
         "symbol": "MS",
         "eligible": false,
-        "score": 0.150002,
+        "score": 0.150003,
         "return_5d": 0.038993,
         "return_21d": -0.088536,
-        "momentum_12_1": 0.150002,
+        "momentum_12_1": 0.150003,
         "momentum_63d": -0.188177,
         "momentum_126d": -0.174771,
         "distance_from_200d_average": -0.105251,
@@ -21671,10 +21737,10 @@
       {
         "symbol": "SPYM",
         "eligible": false,
-        "score": 0.145293,
+        "score": 0.145292,
         "return_5d": 0.060047,
         "return_21d": -0.049012,
-        "momentum_12_1": 0.145293,
+        "momentum_12_1": 0.145292,
         "momentum_63d": -0.043183,
         "momentum_126d": -0.029905,
         "distance_from_200d_average": 0.001135,
@@ -21831,10 +21897,10 @@
       {
         "symbol": "CAT",
         "eligible": false,
-        "score": 0.137983,
+        "score": 0.137984,
         "return_5d": 0.121128,
         "return_21d": -0.11602,
-        "momentum_12_1": 0.137983,
+        "momentum_12_1": 0.137984,
         "momentum_63d": -0.280674,
         "momentum_126d": -0.335877,
         "distance_from_200d_average": -0.28135,
@@ -22232,10 +22298,10 @@
       {
         "symbol": "DHR",
         "eligible": true,
-        "score": 0.044951,
+        "score": 0.044952,
         "return_5d": 0.039118,
         "return_21d": -0.033758,
-        "momentum_12_1": 0.044951,
+        "momentum_12_1": 0.044952,
         "momentum_63d": 0.074105,
         "momentum_126d": 0.277932,
         "distance_from_200d_average": 0.139538,
@@ -22632,10 +22698,10 @@
       {
         "symbol": "LQD",
         "eligible": false,
-        "score": -0.029117,
+        "score": -0.029118,
         "return_5d": 0.0027,
         "return_21d": 0.001443,
-        "momentum_12_1": -0.029117,
+        "momentum_12_1": -0.029118,
         "momentum_63d": -0.008937,
         "momentum_126d": -0.02609,
         "distance_from_200d_average": -0.011337,
@@ -22802,7 +22868,7 @@
         "drawdown_from_63d_high": -0.008876,
         "volatility_trailing_exit_threshold": -0.08,
         "price": 81.51,
-        "annualized_volatility": 0.111401,
+        "annualized_volatility": 0.111402,
         "rsi_14": 46.8444,
         "overbought": false,
         "short_horizon_weakness": false,
@@ -23687,11 +23753,11 @@
           "score_advantage": 1.10854,
           "outgoing_score": 0.075918,
           "incoming_score": 1.184458,
-          "calibrated_forward_return_per_score": -0.10336798,
+          "calibrated_forward_return_per_score": -0.10336801,
           "expected_edge_dollars": -0.1879,
           "funded_dollars": 1.64,
-          "required_edge_dollars": 0.1437,
-          "estimated_tax_cost_dollars": 0.1322,
+          "required_edge_dollars": 0.1429,
+          "estimated_tax_cost_dollars": 0.1314,
           "round_trip_cost_dollars": 0.0033,
           "uncertainty_buffer_dollars": 0.0082,
           "calibration_samples": 30
@@ -23704,11 +23770,11 @@
           "score_advantage": 1.080883,
           "outgoing_score": 0.036957,
           "incoming_score": 1.11784,
-          "calibrated_forward_return_per_score": -0.10336798,
+          "calibrated_forward_return_per_score": -0.10336801,
           "expected_edge_dollars": -0.1832,
           "funded_dollars": 1.64,
-          "required_edge_dollars": 0.1437,
-          "estimated_tax_cost_dollars": 0.1322,
+          "required_edge_dollars": 0.1429,
+          "estimated_tax_cost_dollars": 0.1314,
           "round_trip_cost_dollars": 0.0033,
           "uncertainty_buffer_dollars": 0.0082,
           "calibration_samples": 30
@@ -23721,11 +23787,11 @@
           "score_advantage": 1.005676,
           "outgoing_score": 0.047575,
           "incoming_score": 1.053251,
-          "calibrated_forward_return_per_score": -0.10336798,
+          "calibrated_forward_return_per_score": -0.10336801,
           "expected_edge_dollars": -0.1705,
           "funded_dollars": 1.64,
-          "required_edge_dollars": 0.1437,
-          "estimated_tax_cost_dollars": 0.1322,
+          "required_edge_dollars": 0.1429,
+          "estimated_tax_cost_dollars": 0.1314,
           "round_trip_cost_dollars": 0.0033,
           "uncertainty_buffer_dollars": 0.0082,
           "calibration_samples": 30
@@ -23741,8 +23807,8 @@
           "calibrated_forward_return_per_score": -0.0094978,
           "expected_edge_dollars": -0.0148,
           "funded_dollars": 3.21,
-          "required_edge_dollars": 0.1533,
-          "estimated_tax_cost_dollars": 0.1309,
+          "required_edge_dollars": 0.1498,
+          "estimated_tax_cost_dollars": 0.1274,
           "round_trip_cost_dollars": 0.0064,
           "uncertainty_buffer_dollars": 0.0161,
           "calibration_samples": 30
@@ -23758,8 +23824,8 @@
           "calibrated_forward_return_per_score": -0.0094978,
           "expected_edge_dollars": -0.0136,
           "funded_dollars": 3.21,
-          "required_edge_dollars": 0.1533,
-          "estimated_tax_cost_dollars": 0.1309,
+          "required_edge_dollars": 0.1498,
+          "estimated_tax_cost_dollars": 0.1274,
           "round_trip_cost_dollars": 0.0064,
           "uncertainty_buffer_dollars": 0.0161,
           "calibration_samples": 30
@@ -23775,8 +23841,8 @@
           "calibrated_forward_return_per_score": -0.0094978,
           "expected_edge_dollars": -0.0099,
           "funded_dollars": 3.21,
-          "required_edge_dollars": 0.1533,
-          "estimated_tax_cost_dollars": 0.1309,
+          "required_edge_dollars": 0.1498,
+          "estimated_tax_cost_dollars": 0.1274,
           "round_trip_cost_dollars": 0.0064,
           "uncertainty_buffer_dollars": 0.0161,
           "calibration_samples": 30
@@ -23789,11 +23855,11 @@
           "score_advantage": 0.066267,
           "outgoing_score": 0.261397,
           "incoming_score": 0.327664,
-          "calibrated_forward_return_per_score": -0.14680298,
+          "calibrated_forward_return_per_score": -0.14680291,
           "expected_edge_dollars": -0.0535,
           "funded_dollars": 5.5,
-          "required_edge_dollars": 0.1143,
-          "estimated_tax_cost_dollars": 0.0758,
+          "required_edge_dollars": 0.1133,
+          "estimated_tax_cost_dollars": 0.0748,
           "round_trip_cost_dollars": 0.011,
           "uncertainty_buffer_dollars": 0.0275,
           "calibration_samples": 30
@@ -23806,11 +23872,11 @@
           "score_advantage": 0.056049,
           "outgoing_score": 0.244777,
           "incoming_score": 0.300826,
-          "calibrated_forward_return_per_score": -0.14680298,
+          "calibrated_forward_return_per_score": -0.14680291,
           "expected_edge_dollars": -0.0453,
           "funded_dollars": 5.5,
-          "required_edge_dollars": 0.1143,
-          "estimated_tax_cost_dollars": 0.0758,
+          "required_edge_dollars": 0.1133,
+          "estimated_tax_cost_dollars": 0.0748,
           "round_trip_cost_dollars": 0.011,
           "uncertainty_buffer_dollars": 0.0275,
           "calibration_samples": 30
@@ -23823,11 +23889,11 @@
           "score_advantage": 0.160142,
           "outgoing_score": 0.260529,
           "incoming_score": 0.420671,
-          "calibrated_forward_return_per_score": -0.14680298,
+          "calibrated_forward_return_per_score": -0.14680291,
           "expected_edge_dollars": -0.1293,
           "funded_dollars": 5.5,
-          "required_edge_dollars": 0.1143,
-          "estimated_tax_cost_dollars": 0.0758,
+          "required_edge_dollars": 0.1133,
+          "estimated_tax_cost_dollars": 0.0748,
           "round_trip_cost_dollars": 0.011,
           "uncertainty_buffer_dollars": 0.0275,
           "calibration_samples": 30
@@ -23840,13 +23906,13 @@
           "score_advantage": -0.084239,
           "outgoing_score": 0.348865,
           "incoming_score": 0.264626,
-          "calibrated_forward_return_per_score": 0.02259064,
+          "calibrated_forward_return_per_score": 0.02259051,
           "expected_edge_dollars": -0.0134,
-          "funded_dollars": 7.06,
-          "required_edge_dollars": 0.138,
-          "estimated_tax_cost_dollars": 0.0886,
+          "funded_dollars": 7.05,
+          "required_edge_dollars": 0.1398,
+          "estimated_tax_cost_dollars": 0.0904,
           "round_trip_cost_dollars": 0.0141,
-          "uncertainty_buffer_dollars": 0.0353,
+          "uncertainty_buffer_dollars": 0.0352,
           "calibration_samples": 30
         },
         {
@@ -23857,13 +23923,13 @@
           "score_advantage": -0.066611,
           "outgoing_score": 0.329461,
           "incoming_score": 0.26285,
-          "calibrated_forward_return_per_score": 0.02259064,
+          "calibrated_forward_return_per_score": 0.02259051,
           "expected_edge_dollars": -0.0106,
-          "funded_dollars": 7.06,
-          "required_edge_dollars": 0.138,
-          "estimated_tax_cost_dollars": 0.0886,
+          "funded_dollars": 7.05,
+          "required_edge_dollars": 0.1398,
+          "estimated_tax_cost_dollars": 0.0904,
           "round_trip_cost_dollars": 0.0141,
-          "uncertainty_buffer_dollars": 0.0353,
+          "uncertainty_buffer_dollars": 0.0352,
           "calibration_samples": 30
         },
         {
@@ -23871,16 +23937,16 @@
           "incoming_symbol": "LIN",
           "passed": false,
           "data_as_of": "2026-11-30",
-          "score_advantage": -0.092526,
+          "score_advantage": -0.092525,
           "outgoing_score": 0.342772,
-          "incoming_score": 0.250246,
-          "calibrated_forward_return_per_score": 0.02259064,
-          "expected_edge_dollars": -0.0148,
-          "funded_dollars": 7.06,
-          "required_edge_dollars": 0.138,
-          "estimated_tax_cost_dollars": 0.0886,
+          "incoming_score": 0.250247,
+          "calibrated_forward_return_per_score": 0.02259051,
+          "expected_edge_dollars": -0.0147,
+          "funded_dollars": 7.05,
+          "required_edge_dollars": 0.1398,
+          "estimated_tax_cost_dollars": 0.0904,
           "round_trip_cost_dollars": 0.0141,
-          "uncertainty_buffer_dollars": 0.0353,
+          "uncertainty_buffer_dollars": 0.0352,
           "calibration_samples": 30
         },
         {
@@ -23888,16 +23954,16 @@
           "incoming_symbol": "V",
           "passed": false,
           "data_as_of": "2026-11-25",
-          "score_advantage": -0.139709,
-          "outgoing_score": 0.367383,
+          "score_advantage": -0.139708,
+          "outgoing_score": 0.367382,
           "incoming_score": 0.227674,
-          "calibrated_forward_return_per_score": -0.0220437,
-          "expected_edge_dollars": 0.0055,
-          "funded_dollars": 1.78,
-          "required_edge_dollars": 0.0362,
-          "estimated_tax_cost_dollars": 0.0237,
+          "calibrated_forward_return_per_score": -0.02204375,
+          "expected_edge_dollars": 0.0056,
+          "funded_dollars": 1.82,
+          "required_edge_dollars": 0.0422,
+          "estimated_tax_cost_dollars": 0.0295,
           "round_trip_cost_dollars": 0.0036,
-          "uncertainty_buffer_dollars": 0.0089,
+          "uncertainty_buffer_dollars": 0.0091,
           "calibration_samples": 30
         },
         {
@@ -23908,13 +23974,13 @@
           "score_advantage": -0.146999,
           "outgoing_score": 0.351691,
           "incoming_score": 0.204692,
-          "calibrated_forward_return_per_score": -0.0220437,
-          "expected_edge_dollars": 0.0058,
-          "funded_dollars": 1.78,
-          "required_edge_dollars": 0.0362,
-          "estimated_tax_cost_dollars": 0.0237,
+          "calibrated_forward_return_per_score": -0.02204375,
+          "expected_edge_dollars": 0.0059,
+          "funded_dollars": 1.82,
+          "required_edge_dollars": 0.0422,
+          "estimated_tax_cost_dollars": 0.0295,
           "round_trip_cost_dollars": 0.0036,
-          "uncertainty_buffer_dollars": 0.0089,
+          "uncertainty_buffer_dollars": 0.0091,
           "calibration_samples": 30
         },
         {
@@ -23925,64 +23991,64 @@
           "score_advantage": -0.127155,
           "outgoing_score": 0.364476,
           "incoming_score": 0.237321,
-          "calibrated_forward_return_per_score": -0.0220437,
-          "expected_edge_dollars": 0.005,
-          "funded_dollars": 1.78,
-          "required_edge_dollars": 0.0362,
-          "estimated_tax_cost_dollars": 0.0237,
+          "calibrated_forward_return_per_score": -0.02204375,
+          "expected_edge_dollars": 0.0051,
+          "funded_dollars": 1.82,
+          "required_edge_dollars": 0.0422,
+          "estimated_tax_cost_dollars": 0.0295,
           "round_trip_cost_dollars": 0.0036,
-          "uncertainty_buffer_dollars": 0.0089,
+          "uncertainty_buffer_dollars": 0.0091,
           "calibration_samples": 30
         },
         {
           "outgoing_symbol": "DIVB",
-          "incoming_symbol": "TMO",
+          "incoming_symbol": "PFE",
           "passed": false,
           "data_as_of": "2026-11-25",
-          "score_advantage": -0.205943,
+          "score_advantage": -0.149995,
           "outgoing_score": 0.392585,
-          "incoming_score": 0.186642,
-          "calibrated_forward_return_per_score": -0.03974834,
-          "expected_edge_dollars": 0.0419,
-          "funded_dollars": 5.12,
-          "required_edge_dollars": 0.1389,
-          "estimated_tax_cost_dollars": 0.103,
-          "round_trip_cost_dollars": 0.0102,
-          "uncertainty_buffer_dollars": 0.0256,
+          "incoming_score": 0.24259,
+          "calibrated_forward_return_per_score": -0.01553523,
+          "expected_edge_dollars": 0.0024,
+          "funded_dollars": 1.01,
+          "required_edge_dollars": 0.0264,
+          "estimated_tax_cost_dollars": 0.0194,
+          "round_trip_cost_dollars": 0.002,
+          "uncertainty_buffer_dollars": 0.005,
           "calibration_samples": 30
         },
         {
           "outgoing_symbol": "DIVB",
-          "incoming_symbol": "TMO",
+          "incoming_symbol": "PFE",
           "passed": false,
           "data_as_of": "2026-11-27",
-          "score_advantage": -0.197047,
+          "score_advantage": -0.175004,
           "outgoing_score": 0.379128,
-          "incoming_score": 0.182081,
-          "calibrated_forward_return_per_score": -0.03974834,
-          "expected_edge_dollars": 0.0401,
-          "funded_dollars": 5.12,
-          "required_edge_dollars": 0.1389,
-          "estimated_tax_cost_dollars": 0.103,
-          "round_trip_cost_dollars": 0.0102,
-          "uncertainty_buffer_dollars": 0.0256,
+          "incoming_score": 0.204124,
+          "calibrated_forward_return_per_score": -0.01553523,
+          "expected_edge_dollars": 0.0027,
+          "funded_dollars": 1.01,
+          "required_edge_dollars": 0.0264,
+          "estimated_tax_cost_dollars": 0.0194,
+          "round_trip_cost_dollars": 0.002,
+          "uncertainty_buffer_dollars": 0.005,
           "calibration_samples": 30
         },
         {
           "outgoing_symbol": "DIVB",
-          "incoming_symbol": "TMO",
+          "incoming_symbol": "PFE",
           "passed": false,
           "data_as_of": "2026-11-30",
-          "score_advantage": -0.187193,
+          "score_advantage": -0.161766,
           "outgoing_score": 0.386809,
-          "incoming_score": 0.199616,
-          "calibrated_forward_return_per_score": -0.03974834,
-          "expected_edge_dollars": 0.0381,
-          "funded_dollars": 5.12,
-          "required_edge_dollars": 0.1389,
-          "estimated_tax_cost_dollars": 0.103,
-          "round_trip_cost_dollars": 0.0102,
-          "uncertainty_buffer_dollars": 0.0256,
+          "incoming_score": 0.225043,
+          "calibrated_forward_return_per_score": -0.01553523,
+          "expected_edge_dollars": 0.0025,
+          "funded_dollars": 1.01,
+          "required_edge_dollars": 0.0264,
+          "estimated_tax_cost_dollars": 0.0194,
+          "round_trip_cost_dollars": 0.002,
+          "uncertainty_buffer_dollars": 0.005,
           "calibration_samples": 30
         }
       ],
@@ -37259,15 +37325,15 @@
   ],
   "monitoring_status": {
     "date": "2026-12-01",
-    "checked_at": "2026-12-01T15:35:41.705337+00:00",
+    "checked_at": "2026-12-01T17:36:12.180836+00:00",
     "status": "signal_only_completed",
     "signal_status": "completed",
     "market_open": true,
     "broker_connection_restored": true,
     "current_broker_snapshot": true,
-    "valuation_as_of": "2026-12-01T15:35:03.445Z",
-    "last_signal_generated_at": "2026-12-01T15:34:23.798066+00:00",
+    "valuation_as_of": "2026-12-01T17:35:39.665Z",
+    "last_signal_generated_at": "2026-12-01T17:34:54.786405+00:00",
     "expected_completed_session": "2026-11-30",
-    "message": "December 1 signal completed during the regular session. TradeRiser proposals are available for manual entry; no authorization or order submission occurred."
+    "message": "December 1 rerun signal completed during the regular session. TradeRiser proposals are available for manual entry; no authorization or order submission occurred."
   }
 }
