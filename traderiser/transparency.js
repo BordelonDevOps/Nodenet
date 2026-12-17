@@ -94,7 +94,7 @@ function validateSnapshot(data) {
   const objectRows = new Set(['holdings','trades','historical_trades','decisions','portfolio_history','champion_rankings','challenger_rankings','orders','positions','blocked_orders','comparisons','approved_pairs','evidence']);
   const textRows = new Set(['selected','explanation','disclosures','rules','risk_controls','limitations']);
   const numericFields = new Set(['value','cash','invested','buying_power','net_contributions','investment_gain','simple_return_on_contributions','shares','average_price','cost_basis','current_value','return','return_5d','return_21d','time_weighted_return','actual_return','actual_excess_return','excess_return','change','change_pct','contributions','market_gain','withdrawals','quantity','dollars','dollar_amount','fees','score','momentum_12_1','annualized_volatility','cagr','maximum_drawdown','score_advantage','expected_edge_dollars','required_edge_dollars','estimated_tax_cost_dollars','required_sessions','score_hurdle','consecutive_ineligible_sessions','confirmation_sessions','full_exit_sessions','requested_dollars','live_days','champion_cycles','reconciled_trades']);
-  const booleanFields = new Set(['eligible','overbought','short_horizon_weakness','cost_basis_weakness','cost_basis_evidence_complete','enabled','passed']);
+  const booleanFields = new Set(['eligible','overbought','short_horizon_weakness','cost_basis_weakness','cost_basis_evidence_complete','enabled','passed','sell_all']);
   const privateFields = new Set(['cost_basis_return']);
   const arrayFields = new Set(['holdings','trades','decisions','portfolio_history','disclosures','champion_rankings','challenger_rankings','orders','selected','explanation','rules','risk_controls','limitations','positions','blocked_orders','comparisons','approved_pairs','evidence']);
   const objectFields = new Set(['account','experiment','research','performance','money_weighted','live_benchmark','daily_briefing','plain_language','strategy_profile','backtest','strategy','benchmark','replacement_analysis','staged_derisk_analysis','deferred_follow_up']);
@@ -131,14 +131,28 @@ function holdings(items) {
   if (!items.length) return empty('No published positions.');
   return table(['Symbol','Shares','Average purchase','Cost basis','Current value','Strategy'], items.map(x=>[escapeText(x.symbol),escapeText(x.shares),money(x.average_price),money(x.cost_basis),money(x.current_value),escapeText(x.strategy)]), 'Published holdings, all six columns');
 }
+function orderSummary(o) {
+  const symbol = escapeText(o.symbol);
+  if (o.side === 'sell' && o.sell_all === true) {
+    return 'Sell all '+symbol+' shares (estimated '+money(o.dollars)+')';
+  }
+  return human(o.side)+' '+money(o.dollars)+' of '+symbol;
+}
+function orderLabel(o, code) {
+  if (o.sell_all === false && ['staged_derisk_full_exit','persistent_eligibility_failure_exit'].includes(code)) {
+    return 'Exit rule triggered';
+  }
+  return actionLabel(code);
+}
 function decisionLedger(items) {
   if (!items.length) return empty('No published decisions.');
   return items.map(x=>'<article class="decision"><div class="pill">'+human(x.kind)+' · '+human(x.status)+'</div><h3>'+
     (x.kind==='historical_trade' ? 'Historical broker fill (delegated authorization not established)' : x.kind==='executed_trade' ? 'Recorded delegated broker fill' : (x.selected.length ? 'Selected '+escapeText(x.selected.join(', ')) : 'No allocation change'))+
     '</h3><div class="decision-time">'+date(x.generated_at)+'</div>'+
-    (x.orders.length ? '<ul class="orders">'+x.orders.map(o=>'<li>'+human(o.side)+' '+money(o.dollars)+' of '+escapeText(o.symbol)+' · '+actionLabel(o.decision_class)+' · '+human(o.status||x.status)+
+    (x.orders.length ? '<ul class="orders">'+x.orders.map(o=>'<li>'+orderSummary(o)+' · '+orderLabel(o,o.decision_class)+' · '+human(o.status||x.status)+
+      (o.side==='sell' && o.sell_all===false ? '<div class="sub">Dollar sale only. A balance may remain.</div>' : '')+
       (o.quantity!=null ? ' · '+escapeText(o.quantity)+' shares at '+money(o.average_price)+' · fees '+money(o.fees) : '')+
-      (o.reason ? '<div class="sub">'+actionLabel(o.reason)+'</div>' : '')+'</li>').join('')+'</ul>' : '<p class="sub">No order was proposed in this cycle.</p>')+
+      (o.reason ? '<div class="sub">'+orderLabel(o,o.reason)+'</div>' : '')+'</li>').join('')+'</ul>' : '<p class="sub">No order was proposed in this cycle.</p>')+
     (['executed_trade','historical_trade'].includes(x.kind) ? '<div class="reason">Decision source: '+human(x.decision_source)+' · Broker submission: '+human(x.broker_submission_source)+' · Authorization: '+human(x.authorization_label)+' · Reconciliation: '+(x.reconciled===true ? 'matched' : x.reconciled===false ? 'mismatch' : 'not recorded')+'</div>' : '')+
     deferredFollowUp(x.deferred_follow_up)+
     x.explanation.slice(0,2).map(reason=>'<div class="reason">'+escapeText(reason)+'</div>').join('')+'</article>').join('');
