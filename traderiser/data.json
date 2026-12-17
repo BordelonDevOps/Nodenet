@@ -1,7 +1,7 @@
 {
   "schema_version": "1.8.0",
-  "published_at": "2026-12-17T15:36:02.222815+00:00",
-  "valuation_as_of": "2026-12-17T15:32:16.914000+00:00",
+  "published_at": "2026-12-17T16:55:57.951771+00:00",
+  "valuation_as_of": "2026-12-17T16:54:26.845000+00:00",
   "valuation_provenance": "fresh_broker_supplied",
   "experiment": {
     "name": "TradeRiser Agentic Trading Experiment",
@@ -10,13 +10,13 @@
     "objective": "Continue the live observation through December 31, 2026 using the experiment&amp;#x27;s cumulative contributed funds."
   },
   "account": {
-    "value": 106.8841,
-    "cash": 10.0,
-    "invested": 96.8861,
-    "buying_power": 10.0,
+    "value": 107.0765,
+    "cash": 40.44,
+    "invested": 66.6365,
+    "buying_power": 40.44,
     "net_contributions": 10.0,
-    "investment_gain": 96.8841,
-    "simple_return_on_contributions": 9.68841,
+    "investment_gain": 97.0765,
+    "simple_return_on_contributions": 9.70765,
     "currency": "USD",
     "contribution_source": "account_owner_correction",
     "cash_flow_history_complete": false
@@ -27,7 +27,7 @@
       "shares": 1.1e-05,
       "average_price": 0.0,
       "cost_basis": 0.0,
-      "current_value": 0.00289102,
+      "current_value": 0.0029049349999999995,
       "strategy": "champion"
     },
     {
@@ -35,7 +35,7 @@
       "shares": 0.101018,
       "average_price": 66.42,
       "cost_basis": 6.70961556,
-      "current_value": 6.732344609999999,
+      "current_value": 6.76012456,
       "strategy": "champion"
     },
     {
@@ -43,23 +43,7 @@
       "shares": 9e-05,
       "average_price": 111.11,
       "cost_basis": 0.0099999,
-      "current_value": 0.009162,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "JNJ",
-      "shares": 0.018178,
-      "average_price": 260.75,
-      "cost_basis": 4.7399135,
-      "current_value": 4.5596786300000005,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "LLY",
-      "shares": 0.007813,
-      "average_price": 1389.99,
-      "cost_basis": 10.85999187,
-      "current_value": 10.308550330000001,
+      "current_value": 0.009189,
       "strategy": "champion"
     },
     {
@@ -67,7 +51,7 @@
       "shares": 0.001677,
       "average_price": 787.12,
       "cost_basis": 1.3200002400000002,
-      "current_value": 1.72746093,
+      "current_value": 1.72943979,
       "strategy": "champion"
     },
     {
@@ -75,7 +59,7 @@
       "shares": 0.030716,
       "average_price": 339.56,
       "cost_basis": 10.429924960000001,
-      "current_value": 10.054268279999999,
+      "current_value": 10.0948134,
       "strategy": "champion"
     },
     {
@@ -83,7 +67,7 @@
       "shares": 0.010548,
       "average_price": 454.11,
       "cost_basis": 4.7899522800000005,
-      "current_value": 4.97296008,
+      "current_value": 4.98888756,
       "strategy": "champion"
     },
     {
@@ -91,15 +75,7 @@
       "shares": 0.958381,
       "average_price": 35.37,
       "cost_basis": 33.89793597,
-      "current_value": 32.1056676619,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "KO",
-      "shares": 0.056092,
-      "average_price": 98.41,
-      "cost_basis": 5.52001372,
-      "current_value": 5.199728400000001,
+      "current_value": 32.200643219,
       "strategy": "champion"
     },
     {
@@ -107,31 +83,7 @@
       "shares": 0.026451,
       "average_price": 100.56,
       "cost_basis": 2.65991256,
-      "current_value": 2.6606029311,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "GILD",
-      "shares": 0.018681,
-      "average_price": 178.26,
-      "cost_basis": 3.33007506,
-      "current_value": 2.8811706299999997,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "PFE",
-      "shares": 0.154143,
-      "average_price": 28.42,
-      "cost_basis": 4.3807440600000005,
-      "current_value": 3.9691822500000002,
-      "strategy": "champion"
-    },
-    {
-      "symbol": "ABBV",
-      "shares": 0.012656,
-      "average_price": 297.09,
-      "cost_basis": 3.75997104,
-      "current_value": 3.57145992,
+      "current_value": 2.6604415799999996,
       "strategy": "champion"
     },
     {
@@ -139,7 +91,7 @@
       "shares": 0.010244,
       "average_price": 395.35,
       "cost_basis": 4.0499654000000005,
-      "current_value": 4.6907276,
+      "current_value": 4.72545476,
       "strategy": "champion"
     },
     {
@@ -147,7 +99,7 @@
       "shares": 0.009588,
       "average_price": 335.84,
       "cost_basis": 3.2200339199999997,
-      "current_value": 3.4402702799999996,
+      "current_value": 3.4646238,
       "strategy": "champion"
     }
   ],
@@ -2697,6 +2649,120 @@
       "execution_label": "historical_fill",
       "decision_source": "not_recorded",
       "broker_submission_source": "drip"
+    },
+    {
+      "symbol": "PFE",
+      "side": "sell",
+      "dollar_amount": 3.9576,
+      "filled_notional": 3.9576,
+      "state": "filled",
+      "quantity": 0.154143,
+      "average_price": 25.675,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T15:58:36.543000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
+    },
+    {
+      "symbol": "JNJ",
+      "side": "sell",
+      "dollar_amount": 4.5541,
+      "filled_notional": 4.5541,
+      "state": "filled",
+      "quantity": 0.018178,
+      "average_price": 250.5306,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T15:58:59.426000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
+    },
+    {
+      "symbol": "LLY",
+      "side": "sell",
+      "dollar_amount": 10.2891,
+      "filled_notional": 10.2891,
+      "state": "filled",
+      "quantity": 0.007813,
+      "average_price": 1316.92,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T16:17:45.990000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
+    },
+    {
+      "symbol": "GILD",
+      "side": "sell",
+      "dollar_amount": 2.8606,
+      "filled_notional": 2.8606,
+      "state": "filled",
+      "quantity": 0.018681,
+      "average_price": 153.1303,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T16:18:06.571000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
+    },
+    {
+      "symbol": "KO",
+      "side": "sell",
+      "dollar_amount": 5.2017,
+      "filled_notional": 5.2017,
+      "state": "filled",
+      "quantity": 0.056092,
+      "average_price": 92.735,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T16:18:41.678000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
+    },
+    {
+      "symbol": "ABBV",
+      "side": "sell",
+      "dollar_amount": 3.5761,
+      "filled_notional": 3.5761,
+      "state": "filled",
+      "quantity": 0.012656,
+      "average_price": 282.56,
+      "fees": 0.0,
+      "reconciled_at": "2026-12-17T16:22:21.882000+00:00",
+      "authorized": null,
+      "orders_match": null,
+      "deferred_follow_up": null,
+      "source": "user",
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "execution_label": "historical_fill",
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user"
     }
   ],
   "decisions": [
@@ -17519,6 +17585,286 @@
       ],
       "regime": null,
       "stage": "evaluation"
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T15:58:36.543000+00:00",
+      "status": "filled",
+      "selected": [
+        "PFE"
+      ],
+      "orders": [
+        {
+          "symbol": "PFE",
+          "side": "sell",
+          "dollars": 3.9576,
+          "status": "filled",
+          "quantity": 0.154143,
+          "average_price": 25.675,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T15:58:59.426000+00:00",
+      "status": "filled",
+      "selected": [
+        "JNJ"
+      ],
+      "orders": [
+        {
+          "symbol": "JNJ",
+          "side": "sell",
+          "dollars": 4.5541,
+          "status": "filled",
+          "quantity": 0.018178,
+          "average_price": 250.5306,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T16:17:45.990000+00:00",
+      "status": "filled",
+      "selected": [
+        "LLY"
+      ],
+      "orders": [
+        {
+          "symbol": "LLY",
+          "side": "sell",
+          "dollars": 10.2891,
+          "status": "filled",
+          "quantity": 0.007813,
+          "average_price": 1316.92,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T16:18:06.571000+00:00",
+      "status": "filled",
+      "selected": [
+        "GILD"
+      ],
+      "orders": [
+        {
+          "symbol": "GILD",
+          "side": "sell",
+          "dollars": 2.8606,
+          "status": "filled",
+          "quantity": 0.018681,
+          "average_price": 153.1303,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T16:18:41.678000+00:00",
+      "status": "filled",
+      "selected": [
+        "KO"
+      ],
+      "orders": [
+        {
+          "symbol": "KO",
+          "side": "sell",
+          "dollars": 5.2017,
+          "status": "filled",
+          "quantity": 0.056092,
+          "average_price": 92.735,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "historical_trade",
+      "generated_at": "2026-12-17T16:22:21.882000+00:00",
+      "status": "filled",
+      "selected": [
+        "ABBV"
+      ],
+      "orders": [
+        {
+          "symbol": "ABBV",
+          "side": "sell",
+          "dollars": 3.5761,
+          "status": "filled",
+          "quantity": 0.012656,
+          "average_price": 282.56,
+          "fees": 0.0
+        }
+      ],
+      "authorized": null,
+      "authorization_basis": null,
+      "authorization_label": "historical_fill_no_delegated_authorization",
+      "reconciled": null,
+      "source": "user",
+      "execution_label": "historical_fill",
+      "deferred_follow_up": null,
+      "decision_source": "not_recorded",
+      "broker_submission_source": "user",
+      "stage": "history",
+      "explanation": [
+        "A terminal historical fill is included for continuity; no delegated authorization is claimed."
+      ],
+      "regime": null
+    },
+    {
+      "kind": "champion",
+      "generated_at": "2026-12-17T16:54:10.628658+00:00",
+      "status": "proposed",
+      "selected": [
+        "ABBV",
+        "ABT",
+        "ANET",
+        "BIL",
+        "CSCO",
+        "DHR",
+        "FTNT",
+        "NET",
+        "PANW",
+        "PG",
+        "PLTR",
+        "SGOV",
+        "SHOP",
+        "TMO",
+        "VZ"
+      ],
+      "orders": [
+        {
+          "symbol": "AAPL",
+          "side": "sell",
+          "dollars": 5.05,
+          "reason": "persistent_eligibility_failure_reduction",
+          "decision_class": "staged_derisk",
+          "ineligible_sessions": 3
+        },
+        {
+          "symbol": "SCHD",
+          "side": "sell",
+          "dollars": 7.5,
+          "reason": "persistent_eligibility_failure_reduction",
+          "decision_class": "staged_derisk",
+          "ineligible_sessions": 4
+        },
+        {
+          "symbol": "DIVB",
+          "side": "sell",
+          "dollars": 3.38,
+          "reason": "persistent_eligibility_failure_reduction",
+          "decision_class": "staged_derisk",
+          "ineligible_sessions": 4
+        },
+        {
+          "symbol": "SGOV",
+          "side": "buy",
+          "dollars": 7.5,
+          "reason": "rules_based_rebalance",
+          "decision_class": "routine_replacement",
+          "funding_source": "available_cash"
+        },
+        {
+          "symbol": "BIL",
+          "side": "buy",
+          "dollars": 7.5,
+          "reason": "rules_based_rebalance",
+          "decision_class": "routine_replacement",
+          "funding_source": "available_cash"
+        }
+      ],
+      "explanation": [
+        "The December 17 rerun at 10:54 AM Central reflects six confirmed sales since the 9:31 AM signal. The new list replaces the earlier proposals.",
+        "AAPL, SCHD and DIVB are partial reductions in dollars after persistent price deterioration over 5 and 21 sessions. Both purchases use existing cash. Neither requires another sale.",
+        "The December 17 signal rerun completed at 10:54 AM Central for manual entry. No orders were authorized or submitted.",
+        "Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred.",
+        "AAPL: reduce exposure after persistent material 5/21-session price deterioration.",
+        "SCHD: reduce exposure after persistent material 5/21-session price deterioration.",
+        "DIVB: reduce exposure after persistent material 5/21-session price deterioration.",
+        "SGOV: rebalance to rules-based target.",
+        "BIL: rebalance to rules-based target.",
+        "IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal).",
+        "IHE: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal).",
+        "AMGN: short_horizon_weakness is awaiting confirmation (2 of 3 completed sessions).",
+        "Robinhood confirmed manual sales that closed PFE, JNJ, LLY, GILD, KO and ABBV. Their combined proceeds were $30.44 with $0.00 in fees.",
+        "The morning signal proposed partial reductions in LLY, GILD and KO and had no ABBV sale. The recorded fills reflect the quantities actually sold."
+      ],
+      "regime": null,
+      "stage": "evaluation"
     }
   ],
   "portfolio_history": [
@@ -20491,98 +20837,68 @@
     },
     {
       "date": "2026-12-17",
-      "value": 106.8841,
-      "cash": 10.0,
+      "value": 107.0765,
+      "cash": 40.44,
       "holdings": [
         {
           "symbol": "IWM",
           "shares": 1.1e-05,
-          "value": 0.00289102
+          "value": 0.0029049349999999995
         },
         {
           "symbol": "DIVB",
           "shares": 0.101018,
-          "value": 6.732344609999999
+          "value": 6.76012456
         },
         {
           "symbol": "IHE",
           "shares": 9e-05,
-          "value": 0.009162
-        },
-        {
-          "symbol": "JNJ",
-          "shares": 0.018178,
-          "value": 4.5596786300000005
-        },
-        {
-          "symbol": "LLY",
-          "shares": 0.007813,
-          "value": 10.308550330000001
+          "value": 0.009189
         },
         {
           "symbol": "REGN",
           "shares": 0.001677,
-          "value": 1.72746093
+          "value": 1.72943979
         },
         {
           "symbol": "AAPL",
           "shares": 0.030716,
-          "value": 10.054268279999999
+          "value": 10.0948134
         },
         {
           "symbol": "AMGN",
           "shares": 0.010548,
-          "value": 4.97296008
+          "value": 4.98888756
         },
         {
           "symbol": "SCHD",
           "shares": 0.958381,
-          "value": 32.1056676619
-        },
-        {
-          "symbol": "KO",
-          "shares": 0.056092,
-          "value": 5.199728400000001
+          "value": 32.200643219
         },
         {
           "symbol": "SGOV",
           "shares": 0.026451,
-          "value": 2.6606029311
-        },
-        {
-          "symbol": "GILD",
-          "shares": 0.018681,
-          "value": 2.8811706299999997
-        },
-        {
-          "symbol": "PFE",
-          "shares": 0.154143,
-          "value": 3.9691822500000002
-        },
-        {
-          "symbol": "ABBV",
-          "shares": 0.012656,
-          "value": 3.57145992
+          "value": 2.6604415799999996
         },
         {
           "symbol": "PANW",
           "shares": 0.010244,
-          "value": 4.6907276
+          "value": 4.72545476
         },
         {
           "symbol": "NET",
           "shares": 0.009588,
-          "value": 3.4402702799999996
+          "value": 3.4646238
         }
       ],
-      "captured_at": "2026-12-17T15:32:16.914000+00:00",
+      "captured_at": "2026-12-17T16:54:26.845000+00:00",
       "source": "fresh_broker_supplied",
       "breakdown_estimated": false,
       "note": "Lifetime net contributions reflect the account owner's corrected total. A corrected dated cash-flow ledger was not supplied; historical cash-flow returns and matched benchmark comparisons are unavailable.",
       "net_cash_flow": null,
       "contributions": null,
       "withdrawals": null,
-      "change": 33.182,
+      "change": 33.3744,
       "change_pct": null,
       "market_gain": null,
       "return_unavailable_reason": "corrected_contribution_history_timing_unknown",
@@ -20596,7 +20912,7 @@
     }
   ],
   "performance": {
-    "simple_return_on_contributions": 9.68841,
+    "simple_return_on_contributions": 9.70765,
     "time_weighted_return": null,
     "time_weighted_quality": "unavailable_corrected_cash_flow_history",
     "money_weighted": {
@@ -20620,12 +20936,12 @@
   },
   "daily_briefing": {
     "as_of": "2026-12-17",
-    "headline": "TradeRiser proposed eight sales and two purchases on December 17.",
-    "portfolio_context": "Robinhood reported an account value of $106.88 across 16 holdings and cash as of 2026-12-17T15:32:16.914Z. Cash and unleveraged buying power were each $10.00. No new fills were observed since the preceding snapshot. Lifetime contributions remain at the owner-corrected $10.00. Without a corrected dated funding ledger, the difference between account value and contributions cannot establish market performance.",
-    "market_context": "The completed-session screen qualified PANW, FTNT, NET, ANET, REGN, PG, VZ, TMO, CSCO, DHR, SGOV, BIL, PLTR, ABT, SHOP for consideration. Separate dividend-yield research, provider catalog as of 2026-10-15: HOOY 88.08%; GDXY 81.80%; PLTW 74.56%; YBTC 60.10%; AMDW 48.24%; BLOX 45.32%; AMDY 35.73%; KSLV 32.57%; IEP 29.83%; OXLC 28.78%. This ranks indicated dividend yield, not total return. High yield can reflect a falling price, a nonrecurring distribution, or an unsustainable payout. It does not affect live orders. Signal-only evaluation completed during the December 17 regular session for manual entry. No orders were authorized or submitted. Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred. PFE: severe trend and drawdown risk exit. JNJ: exit after persistent material 5/21-session price deterioration. AAPL: reduce exposure after persistent material 5/21-session price deterioration. SCHD: reduce exposure after persistent material 5/21-session price deterioration. DIVB: reduce exposure after persistent material 5/21-session price deterioration. LLY: reduce exposure after persistent material 5/21-session price deterioration. GILD: reduce exposure after persistent material 5/21-session price deterioration. KO: reduce exposure after persistent material 5/21-session price deterioration. SGOV: rebalance to rules-based target. BIL: rebalance to rules-based target. IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). IHE: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). ABBV: cost_basis_weakness is awaiting confirmation (1 of 3 completed sessions). AMGN: short_horizon_weakness is awaiting confirmation (2 of 3 completed sessions). Sell all 0.154143 PFE shares (estimated $3.97). TradeRiser flagged severe trend and drawdown risk. JNJ triggered the exit rule after five sessions. TradeRiser rounded the position value before checking for a full exit. The saved $4.56 sale leaves less than one cent at signal prices. AAPL, SCHD, DIVB, LLY, GILD and KO are partial reductions. TradeRiser flagged persistent price deterioration over 5 and 21 sessions for these six positions and JNJ. The $7.50 SGOV and $2.49 BIL purchases use available cash. Neither depends on sale proceeds.",
-    "champion": "Sell all 0.154143 PFE shares (estimated $3.97). Sell $4.56 of JNJ. Sell $5.03 of AAPL. Sell $7.50 of SCHD. Sell $3.37 of DIVB. Sell $5.15 of LLY. Sell $1.44 of GILD. Sell $2.60 of KO. Buy $7.50 of SGOV. Buy $2.49 of BIL.",
+    "headline": "The December 17 rerun proposed three partial sales and two purchases.",
+    "portfolio_context": "Robinhood reported an account value of $107.08 across 10 holdings and cash as of 2026-12-17T16:54:26.845Z. Cash and unleveraged buying power were each $40.44. Robinhood confirmed manual sales that closed PFE, JNJ, LLY, GILD, KO and ABBV. Their combined proceeds were $30.44 with $0.00 in fees. Lifetime contributions remain at the owner-corrected $10.00. Without a corrected dated funding ledger, the difference between account value and contributions cannot establish market performance.",
+    "market_context": "The completed-session screen qualified PANW, FTNT, NET, ANET, ABBV, REGN, PG, VZ, TMO, CSCO, DHR, SGOV, BIL, PLTR, ABT, SHOP for consideration. Separate dividend-yield research, provider catalog as of 2026-10-15: HOOY 88.08%; GDXY 81.80%; PLTW 74.56%; YBTC 60.10%; AMDW 48.24%; BLOX 45.32%; AMDY 35.73%; KSLV 32.57%; IEP 29.83%; OXLC 28.78%. This ranks indicated dividend yield, not total return. High yield can reflect a falling price, a nonrecurring distribution, or an unsustainable payout. It does not affect live orders. The December 17 signal rerun completed at 10:54 AM Central for manual entry. No orders were authorized or submitted. Known unresolved bookkeeping defect: broker-confirmed manually entered fills are not included when reconstructing loss-exit cooldowns or completed staged reductions. Manual entry describes order submission, not the source of the investment decision. The signal is the unchanged application output and may be affected by this missing state; this bookkeeping issue was not changed and no order submission occurred. AAPL: reduce exposure after persistent material 5/21-session price deterioration. SCHD: reduce exposure after persistent material 5/21-session price deterioration. DIVB: reduce exposure after persistent material 5/21-session price deterioration. SGOV: rebalance to rules-based target. BIL: rebalance to rules-based target. IWM: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). IHE: defensive sale is below the minimum order or remaining cycle capacity (suppressed; not a trade proposal). AMGN: short_horizon_weakness is awaiting confirmation (2 of 3 completed sessions). The December 17 rerun at 10:54 AM Central reflects six confirmed sales since the 9:31 AM signal. The new list replaces the earlier proposals. AAPL, SCHD and DIVB are partial reductions in dollars after persistent price deterioration over 5 and 21 sessions. Both purchases use existing cash. Neither requires another sale. Robinhood confirmed manual sales that closed PFE, JNJ, LLY, GILD, KO and ABBV. Their combined proceeds were $30.44 with $0.00 in fees. The morning signal proposed partial reductions in LLY, GILD and KO and had no ABBV sale. The recorded fills reflect the quantities actually sold.",
+    "champion": "Sell $5.05 of AAPL. Sell $7.50 of SCHD. Sell $3.38 of DIVB. Buy $7.50 of SGOV. Buy $7.50 of BIL.",
     "challenger": "Previously produced research is retained with its original dates; no new challenger cycle was run.",
-    "disclosure": "TradeRiser used the December 16 close for its December 17 signal. Orders require manual entry. This run did not authorize or submit any trades."
+    "disclosure": "TradeRiser used the December 16 close and fresh broker data for the December 17 rerun. Orders require manual entry. This run did not authorize or submit any trades."
   },
   "plain_language": {
     "covariance-aware equal risk contribution": "Sizes holdings so one volatile or closely related investment does not dominate the portfolio's risk.",
@@ -20657,7 +20973,7 @@
   },
   "evidence": {
     "live_days": 130,
-    "champion_cycles": 139,
+    "champion_cycles": 140,
     "challenger_cycles": 63,
     "reconciled_trades": 13,
     "benchmark": "Equal-weight provider universe",
@@ -20934,10 +21250,10 @@
       {
         "symbol": "MRVL",
         "eligible": false,
-        "score": 0.728046,
+        "score": 0.728045,
         "return_5d": 0.034247,
         "return_21d": 0.094868,
-        "momentum_12_1": 0.728046,
+        "momentum_12_1": 0.728045,
         "momentum_63d": -0.338824,
         "momentum_126d": -0.450079,
         "distance_from_200d_average": -0.180943,
@@ -21289,11 +21605,10 @@
         "price": 93.14,
         "annualized_volatility": 0.179711,
         "rsi_14": 30.5446,
-        "consecutive_ineligible_sessions": 3,
         "overbought": false,
         "short_horizon_weakness": true,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "SOXX",
@@ -21330,11 +21645,10 @@
         "price": 155.24,
         "annualized_volatility": 0.28901,
         "rsi_14": 14.4195,
-        "consecutive_ineligible_sessions": 4,
         "overbought": false,
         "short_horizon_weakness": true,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "ABNB",
@@ -21451,11 +21765,10 @@
         "price": 1331.11,
         "annualized_volatility": 0.304617,
         "rsi_14": 35.9498,
-        "consecutive_ineligible_sessions": 4,
         "overbought": false,
         "short_horizon_weakness": true,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "DE",
@@ -21553,11 +21866,10 @@
         "price": 253.5,
         "annualized_volatility": 0.257638,
         "rsi_14": 24.1528,
-        "consecutive_ineligible_sessions": 5,
         "overbought": false,
         "short_horizon_weakness": true,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "ANET",
@@ -21581,7 +21893,7 @@
       },
       {
         "symbol": "ABBV",
-        "eligible": false,
+        "eligible": true,
         "score": 0.333768,
         "return_5d": -0.024148,
         "return_21d": -0.03412,
@@ -21594,11 +21906,10 @@
         "price": 284.5,
         "annualized_volatility": 0.212413,
         "rsi_14": 36.1003,
-        "consecutive_ineligible_sessions": 1,
         "overbought": false,
         "short_horizon_weakness": false,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "SCHD",
@@ -22047,10 +22358,10 @@
       {
         "symbol": "TMO",
         "eligible": true,
-        "score": 0.203727,
+        "score": 0.203726,
         "return_5d": 0.003645,
         "return_21d": 0.011006,
-        "momentum_12_1": 0.203727,
+        "momentum_12_1": 0.203726,
         "momentum_63d": 0.0617,
         "momentum_126d": 0.51503,
         "distance_from_200d_average": 0.221081,
@@ -22279,11 +22590,10 @@
         "price": 25.5,
         "annualized_volatility": 0.242991,
         "rsi_14": 22.4907,
-        "consecutive_ineligible_sessions": 4,
         "overbought": false,
         "short_horizon_weakness": true,
-        "cost_basis_weakness": true,
-        "cost_basis_evidence_complete": true
+        "cost_basis_weakness": false,
+        "cost_basis_evidence_complete": false
       },
       {
         "symbol": "XLK",
@@ -22633,7 +22943,7 @@
         "return_21d": -0.130729,
         "momentum_12_1": 0.097772,
         "momentum_63d": -0.200909,
-        "momentum_126d": -0.25874,
+        "momentum_126d": -0.258739,
         "distance_from_200d_average": -0.161335,
         "drawdown_from_63d_high": -0.214815,
         "volatility_trailing_exit_threshold": -0.08,
@@ -23319,7 +23629,7 @@
         "drawdown_from_63d_high": -0.005546,
         "volatility_trailing_exit_threshold": -0.08,
         "price": 103.65,
-        "annualized_volatility": 0.061809,
+        "annualized_volatility": 0.061808,
         "rsi_14": 46.3024,
         "overbought": false,
         "short_horizon_weakness": false,
@@ -23329,10 +23639,10 @@
       {
         "symbol": "IEF",
         "eligible": false,
-        "score": -0.027784,
+        "score": -0.027783,
         "return_5d": 0.005808,
         "return_21d": 0.020585,
-        "momentum_12_1": -0.027784,
+        "momentum_12_1": -0.027783,
         "momentum_63d": 0.016214,
         "momentum_126d": -0.003507,
         "distance_from_200d_average": 0.002718,
@@ -23393,7 +23703,7 @@
         "return_5d": 0.04186,
         "return_21d": 0.083042,
         "momentum_12_1": -0.030096,
-        "momentum_63d": -0.004904,
+        "momentum_63d": -0.004905,
         "momentum_126d": 0.196243,
         "distance_from_200d_average": 0.081894,
         "drawdown_from_63d_high": -0.127525,
@@ -23735,7 +24045,7 @@
         "return_21d": 0.003141,
         "momentum_12_1": 0.033633,
         "momentum_63d": 0.009639,
-        "momentum_126d": 0.018737,
+        "momentum_126d": 0.018736,
         "distance_from_200d_average": 0.014638,
         "drawdown_from_63d_high": 0.0,
         "volatility_trailing_exit_threshold": -0.08,
@@ -23770,10 +24080,10 @@
       {
         "symbol": "MCD",
         "eligible": false,
-        "score": -0.121343,
+        "score": -0.121344,
         "return_5d": -0.01169,
         "return_21d": 0.022855,
-        "momentum_12_1": -0.121343,
+        "momentum_12_1": -0.121344,
         "momentum_63d": 0.130665,
         "momentum_126d": -0.003085,
         "distance_from_200d_average": 0.023999,
@@ -24736,13 +25046,13 @@
           "score_advantage": -0.648099,
           "outgoing_score": 0.531618,
           "incoming_score": -0.116481,
-          "calibrated_forward_return_per_score": 0.03734404,
-          "expected_edge_dollars": -0.0806,
-          "funded_dollars": 3.33,
-          "required_edge_dollars": 0.1084,
-          "estimated_tax_cost_dollars": 0.0851,
+          "calibrated_forward_return_per_score": 0.03734402,
+          "expected_edge_dollars": -0.0813,
+          "funded_dollars": 3.36,
+          "required_edge_dollars": 0.1212,
+          "estimated_tax_cost_dollars": 0.0977,
           "round_trip_cost_dollars": 0.0067,
-          "uncertainty_buffer_dollars": 0.0167,
+          "uncertainty_buffer_dollars": 0.0168,
           "calibration_samples": 30
         },
         {
@@ -24753,13 +25063,13 @@
           "score_advantage": -0.627213,
           "outgoing_score": 0.51062,
           "incoming_score": -0.116593,
-          "calibrated_forward_return_per_score": 0.03734404,
-          "expected_edge_dollars": -0.078,
-          "funded_dollars": 3.33,
-          "required_edge_dollars": 0.1084,
-          "estimated_tax_cost_dollars": 0.0851,
+          "calibrated_forward_return_per_score": 0.03734402,
+          "expected_edge_dollars": -0.0787,
+          "funded_dollars": 3.36,
+          "required_edge_dollars": 0.1212,
+          "estimated_tax_cost_dollars": 0.0977,
           "round_trip_cost_dollars": 0.0067,
-          "uncertainty_buffer_dollars": 0.0167,
+          "uncertainty_buffer_dollars": 0.0168,
           "calibration_samples": 30
         },
         {
@@ -24770,13 +25080,13 @@
           "score_advantage": -0.608945,
           "outgoing_score": 0.492578,
           "incoming_score": -0.116367,
-          "calibrated_forward_return_per_score": 0.03734404,
-          "expected_edge_dollars": -0.0757,
-          "funded_dollars": 3.33,
-          "required_edge_dollars": 0.1084,
-          "estimated_tax_cost_dollars": 0.0851,
+          "calibrated_forward_return_per_score": 0.03734402,
+          "expected_edge_dollars": -0.0764,
+          "funded_dollars": 3.36,
+          "required_edge_dollars": 0.1212,
+          "estimated_tax_cost_dollars": 0.0977,
           "round_trip_cost_dollars": 0.0067,
-          "uncertainty_buffer_dollars": 0.0167,
+          "uncertainty_buffer_dollars": 0.0168,
           "calibration_samples": 30
         }
       ],
@@ -24837,34 +25147,13 @@
           ]
         },
         {
-          "symbol": "ABBV",
-          "action": "awaiting_confirmation",
-          "confirmation_sessions": 3,
-          "full_exit_sessions": 5,
-          "consecutive_ineligible_sessions": 1,
-          "trigger": "cost_basis_weakness",
-          "estimated_tax_cost_dollars": 0.0,
-          "evidence": [
-            {
-              "data_as_of": "2026-12-16",
-              "eligible": true,
-              "return_5d": -0.024148,
-              "return_21d": -0.03412,
-              "distance_from_200d_average": 0.158275,
-              "momentum_126d": 0.303098,
-              "momentum_63d": 0.084186,
-              "short_horizon_weakness": false
-            }
-          ]
-        },
-        {
           "symbol": "AMGN",
           "action": "awaiting_confirmation",
           "confirmation_sessions": 3,
           "full_exit_sessions": 5,
           "consecutive_ineligible_sessions": 2,
           "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0744,
+          "estimated_tax_cost_dollars": 0.0812,
           "evidence": [
             {
               "data_as_of": "2026-12-16",
@@ -24905,7 +25194,7 @@
           "full_exit_sessions": 5,
           "consecutive_ineligible_sessions": 4,
           "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0,
+          "estimated_tax_cost_dollars": 0.0066,
           "evidence": [
             {
               "data_as_of": "2026-12-16",
@@ -24954,68 +25243,7 @@
               "return_21d": -0.02705,
               "distance_from_200d_average": 0.102636,
               "momentum_126d": 0.142426,
-              "momentum_63d": 0.020151,
-              "short_horizon_weakness": false
-            }
-          ]
-        },
-        {
-          "symbol": "GILD",
-          "action": "partial_reduction",
-          "confirmation_sessions": 3,
-          "full_exit_sessions": 5,
-          "consecutive_ineligible_sessions": 4,
-          "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0,
-          "evidence": [
-            {
-              "data_as_of": "2026-12-16",
-              "eligible": false,
-              "return_5d": -0.090508,
-              "return_21d": -0.068853,
-              "distance_from_200d_average": 0.090175,
-              "momentum_126d": 0.250861,
-              "momentum_63d": 0.034142,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-15",
-              "eligible": false,
-              "return_5d": -0.096043,
-              "return_21d": -0.076467,
-              "distance_from_200d_average": 0.084896,
-              "momentum_126d": 0.226925,
-              "momentum_63d": 0.051107,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-14",
-              "eligible": false,
-              "return_5d": -0.079204,
-              "return_21d": -0.049598,
-              "distance_from_200d_average": 0.115902,
-              "momentum_126d": 0.291384,
-              "momentum_63d": 0.091046,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-11",
-              "eligible": false,
-              "return_5d": -0.04968,
-              "return_21d": -0.020621,
-              "distance_from_200d_average": 0.162654,
-              "momentum_126d": 0.339795,
-              "momentum_63d": 0.141768,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-10",
-              "eligible": true,
-              "return_5d": -0.014028,
-              "return_21d": -0.008662,
-              "distance_from_200d_average": 0.185792,
-              "momentum_126d": 0.362227,
-              "momentum_63d": 0.185249,
+              "momentum_63d": 0.020152,
               "short_horizon_weakness": false
             }
           ]
@@ -25082,186 +25310,13 @@
           ]
         },
         {
-          "symbol": "JNJ",
-          "action": "full_exit",
-          "confirmation_sessions": 3,
-          "full_exit_sessions": 5,
-          "consecutive_ineligible_sessions": 5,
-          "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0,
-          "evidence": [
-            {
-              "data_as_of": "2026-12-16",
-              "eligible": false,
-              "return_5d": -0.049066,
-              "return_21d": -0.09834,
-              "distance_from_200d_average": 0.012189,
-              "momentum_126d": 0.093171,
-              "momentum_63d": -0.057197,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-15",
-              "eligible": false,
-              "return_5d": -0.045438,
-              "return_21d": -0.100805,
-              "distance_from_200d_average": 0.021069,
-              "momentum_126d": 0.097934,
-              "momentum_63d": -0.038667,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-14",
-              "eligible": false,
-              "return_5d": -0.031242,
-              "return_21d": -0.080015,
-              "distance_from_200d_average": 0.036752,
-              "momentum_126d": 0.112283,
-              "momentum_63d": -0.023824,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-11",
-              "eligible": false,
-              "return_5d": -0.036565,
-              "return_21d": -0.07361,
-              "distance_from_200d_average": 0.032826,
-              "momentum_126d": 0.08378,
-              "momentum_63d": -0.024598,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-10",
-              "eligible": false,
-              "return_5d": -0.027196,
-              "return_21d": -0.079448,
-              "distance_from_200d_average": 0.028058,
-              "momentum_126d": 0.089864,
-              "momentum_63d": -0.026762,
-              "short_horizon_weakness": true
-            }
-          ]
-        },
-        {
-          "symbol": "KO",
-          "action": "partial_reduction",
-          "confirmation_sessions": 3,
-          "full_exit_sessions": 5,
-          "consecutive_ineligible_sessions": 3,
-          "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0,
-          "evidence": [
-            {
-              "data_as_of": "2026-12-16",
-              "eligible": false,
-              "return_5d": -0.0306,
-              "return_21d": -0.058531,
-              "distance_from_200d_average": 0.105079,
-              "momentum_126d": 0.178735,
-              "momentum_63d": 0.063563,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-15",
-              "eligible": false,
-              "return_5d": -0.038331,
-              "return_21d": -0.054424,
-              "distance_from_200d_average": 0.108368,
-              "momentum_126d": 0.17599,
-              "momentum_63d": 0.068037,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-14",
-              "eligible": false,
-              "return_5d": -0.030205,
-              "return_21d": -0.035827,
-              "distance_from_200d_average": 0.110549,
-              "momentum_126d": 0.168083,
-              "momentum_63d": 0.059058,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-11",
-              "eligible": true,
-              "return_5d": -0.016089,
-              "return_21d": -0.029382,
-              "distance_from_200d_average": 0.120388,
-              "momentum_126d": 0.160534,
-              "momentum_63d": 0.066237,
-              "short_horizon_weakness": false
-            }
-          ]
-        },
-        {
-          "symbol": "LLY",
-          "action": "partial_reduction",
-          "confirmation_sessions": 3,
-          "full_exit_sessions": 5,
-          "consecutive_ineligible_sessions": 4,
-          "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.1669,
-          "evidence": [
-            {
-              "data_as_of": "2026-12-16",
-              "eligible": false,
-              "return_5d": -0.054401,
-              "return_21d": -0.07024,
-              "distance_from_200d_average": 0.161785,
-              "momentum_126d": 0.200211,
-              "momentum_63d": 0.156438,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-15",
-              "eligible": false,
-              "return_5d": -0.053802,
-              "return_21d": -0.066519,
-              "distance_from_200d_average": 0.177757,
-              "momentum_126d": 0.203607,
-              "momentum_63d": 0.185702,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-14",
-              "eligible": false,
-              "return_5d": -0.045634,
-              "return_21d": -0.043632,
-              "distance_from_200d_average": 0.19337,
-              "momentum_126d": 0.210396,
-              "momentum_63d": 0.201472,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-11",
-              "eligible": false,
-              "return_5d": -0.034556,
-              "return_21d": -0.042275,
-              "distance_from_200d_average": 0.205111,
-              "momentum_126d": 0.216682,
-              "momentum_63d": 0.209306,
-              "short_horizon_weakness": true
-            },
-            {
-              "data_as_of": "2026-12-10",
-              "eligible": true,
-              "return_5d": -0.015076,
-              "return_21d": -0.042343,
-              "distance_from_200d_average": 0.202717,
-              "momentum_126d": 0.183176,
-              "momentum_63d": 0.229401,
-              "short_horizon_weakness": false
-            }
-          ]
-        },
-        {
           "symbol": "SCHD",
           "action": "partial_reduction",
           "confirmation_sessions": 3,
           "full_exit_sessions": 5,
           "consecutive_ineligible_sessions": 4,
           "trigger": "short_horizon_weakness",
-          "estimated_tax_cost_dollars": 0.0,
+          "estimated_tax_cost_dollars": 0.0294,
           "evidence": [
             {
               "data_as_of": "2026-12-16",
@@ -25332,16 +25387,16 @@
       ]
     },
     "funding_analysis": {
-      "available_contribution_cash": 10.0,
-      "cash_funded_budget": 9.99,
-      "unallocated_cash": 0.0,
+      "available_contribution_cash": 40.44,
+      "cash_funded_budget": 15.0,
+      "unallocated_cash": 25.422,
       "cash_funded_orders": [
         "SGOV",
         "BIL"
       ],
       "existing_holding_fallback_orders": [],
       "sale_funded_pairs": [],
-      "unallocated_reason": null
+      "unallocated_reason": "allocation_constraints"
     },
     "challenger_rankings": [
       {
@@ -38465,14 +38520,14 @@
   ],
   "monitoring_status": {
     "date": "2026-12-17",
-    "checked_at": "2026-12-17T15:36:04.131937+00:00",
+    "checked_at": "2026-12-17T16:55:59.671679+00:00",
     "status": "signal_only_completed",
     "signal_status": "completed",
     "market_open": true,
     "current_broker_snapshot": true,
-    "valuation_as_of": "2026-12-17T15:32:16.914Z",
-    "last_signal_generated_at": "2026-12-17T15:31:56.812603+00:00",
+    "valuation_as_of": "2026-12-17T16:54:26.845Z",
+    "last_signal_generated_at": "2026-12-17T16:54:10.628658+00:00",
     "expected_completed_session": "2026-12-16",
-    "message": "TradeRiser completed the December 17 signal during the regular session. The proposals are for manual entry. No orders were authorized or submitted."
+    "message": "The 10:54 AM Central rerun replaces the morning list for manual entry. No orders were authorized or submitted by this run."
   }
 }
